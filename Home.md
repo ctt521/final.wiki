@@ -19,6 +19,10 @@
 - [8. Seminar](#8-seminar)
 
 ## 1. UCP, FP và các phương pháp ước lượng khác
+### 1.1. Use Case Point
+### 1.2. Function Point
+### 1.3. COCOMO
+
 ## 2. TDD (Test-Driven Development)
 ## 3. Methodology 
    ### 3.1.  Agile: XP, Kanban, Scurm
